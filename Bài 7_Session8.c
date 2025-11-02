@@ -7,7 +7,7 @@ int main(){
 	scanf("%d",&size);
 	
 	for(int i =0; i < size; i++){
-		printf("Gia tri cua listNumber[i] la ");
+		printf("Gia tri cua listNumber[%d] la ",i);
 		scanf("%d",&listNumber[i]);
 		
 		while(listNumber[i] %2==0){
@@ -29,3 +29,4 @@ int main(){
 	
 	return 0;
 }
+
